@@ -3,6 +3,9 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.1.6
+Maya frame range adjustments now also updates the render globals and the animation frame range.
+
 # v0.1.5
 Added Houdini support
 
@@ -23,6 +26,8 @@ Uses new Tank QT access. Updated manifest to be v0.12.5 compliant.
 
 # v0.1.0
 Initial release
+
+
 
 
 
