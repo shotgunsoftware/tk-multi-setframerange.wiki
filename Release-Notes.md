@@ -3,6 +3,13 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.2.1
+Minor tweaks and bug fixes.
+
+*Details:*
+- Softimage logic now sets the global in and out range as well as the render range.
+- Houdini logic now sets the global frame ranges via hscript tset command.
+
 # v0.2.0
 Added support for 3dsmax.
 
@@ -32,6 +39,8 @@ Uses new Tank QT access. Updated manifest to be v0.12.5 compliant.
 
 # v0.1.0
 Initial release
+
+
 
 
 
