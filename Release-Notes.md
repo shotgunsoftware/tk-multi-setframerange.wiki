@@ -3,6 +3,17 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.2.2
+Improved handling of multiple frame range updates.
+
+*Details:*
+The app now attempts to update the frame range every time you run it.
+This is a slight change to the behaviour - previously it would first check
+and see if the frame range needed updating and if so attempt to update it.
+This was causing some issues when a shot for example had different anim and render
+frame ranges. This release solves this by running the update every time to 
+ensure that all fields are updated.
+
 # v0.2.1
 Minor tweaks and bug fixes.
 
@@ -39,6 +50,8 @@ Uses new Tank QT access. Updated manifest to be v0.12.5 compliant.
 
 # v0.1.0
 Initial release
+
+
 
 
 
