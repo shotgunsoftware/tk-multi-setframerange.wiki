@@ -3,6 +3,17 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v1.0.0
+**2019-Oct-23**
+
+Get and set frame range methods broken out into hooks.
+
+*Details:*
+
+Software specific logic for getting and setting the frame range have now been split out into hooks.
+Each hook contains a `get_frame_range` and `set_frame_range` method. This makes it possible to implement behaviour for different engines without needing to modify the base app.
+A big thank you goes to Diego Garcia Huerta for submitting this, and to Alex Hughes for making numerous revisions to get it ready for release.
+
 # v0.3.0
 Adds context changing support.
 
