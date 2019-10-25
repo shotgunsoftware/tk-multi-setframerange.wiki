@@ -6,8 +6,8 @@ questions about a particular release, don't hesitate to contact our support team
 # v0.4.0
 **2019-Oct-24**
 
-Get and set frame range methods broken out into hooks.
-Added a menu_name app setting.
+- Get and set frame range methods broken out into hooks.
+- Added a `menu_name` app setting.
 
 *Details:*
 
