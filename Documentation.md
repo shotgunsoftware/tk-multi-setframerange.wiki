@@ -20,7 +20,11 @@ outs and finally display a summary message:
 ![Nuke](images/nuke.png)
 </center>
 
-If you would like to be able to choose between which fields to sync, you can define separate instances of this app in the environment configuration.
+## Multiple shotgun field synchronisation options
+
+You can define multiple instances of this app in the Shotgun Menu by setting the `menu_name` property.
+This allows the possibility to define a multiple menu actions for synchronization of different Shotgun fields.
+
 To do this, set a different app instance name, `menu_name` and in and out frame fields for each instance:
 
 ```yaml
@@ -40,3 +44,13 @@ These should then appear as separate options in the Shotgun menu:
 ![Multiple instances](images/multiple_instances.png)
 </center>
 
+Note: this is new to version `v0.4.0` of the app.
+
+## Operations hook
+
+The software specific logic for getting the current scene frame range or setting the frame range is handled in the frame
+operations hook. If you are wanting to add support for a new engine or want to change how the behaviour is implemented,
+you can take over the frame operations hook by setting the `hook_frame_operation` app property and 
+implementing your own get and set logic.
+
+Note: this is new to version `v0.4.0` of the app.
