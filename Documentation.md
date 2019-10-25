@@ -20,5 +20,23 @@ outs and finally display a summary message:
 ![Nuke](images/nuke.png)
 </center>
 
+If you would like to be able to choose between which fields to sync, you can define separate instances of this app in the environment configuration.
+To do this, set a different app instance name, `menu_name` and in and out frame fields for each instance:
 
- 
+```yaml
+tk-multi-setframerange_cuts:
+  menu_name: Sync frame range using cut fields
+  sg_in_frame_field: sg_cut_in
+  sg_out_frame_field: sg_cut_out
+  location: "@apps.tk-multi-setframerange.location"
+tk-multi-setframerange_handles:
+  menu_name: Sync frame range using handle fields
+  sg_in_frame_field: sg_handle_in
+  sg_out_frame_field: sg_handle_out
+  location: "@apps.tk-multi-setframerange.location"
+```
+These should then appear as separate options in the Shotgun menu:
+<center>
+![Multiple instances](images/multiple_instances.png)
+</center>
+
