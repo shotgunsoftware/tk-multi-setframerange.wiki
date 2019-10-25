@@ -7,12 +7,14 @@ questions about a particular release, don't hesitate to contact our support team
 **2019-Oct-24**
 
 Get and set frame range methods broken out into hooks.
+Added a menu_name app setting.
 
 *Details:*
 
-Software specific logic for getting and setting the frame range have now been split out into hooks.
+- Software specific logic for getting and setting the frame range have now been split out into hooks.
 Each hook contains a `get_frame_range` and `set_frame_range` method. This makes it possible to implement behaviour for different engines without needing to modify the base app.
 A big thank you goes to Diego Garcia Huerta for submitting this, and to Alex Hughes for making numerous revisions to get it ready for release.
+- There is now a `menu_name` app setting, that allows you to define multiple instances of the app in an environment with different Shotgun menu names. This means you can now have multiple instances pointing at different fields in Shotgun, so that you can choose which fields to synchronize against.
 
 # v0.3.0
 Adds context changing support.
