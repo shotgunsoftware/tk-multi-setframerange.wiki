@@ -6,7 +6,7 @@ questions about a particular release, don't hesitate to contact our support team
 # v0.5.1
 **2021-Dec-1**
 
-* Replacing shotgunsoftware urls with Autodesk Knowledge Network and ShotGrid Developer Documentation pages.
+Replacing shotgunsoftware urls with Autodesk Knowledge Network and ShotGrid Developer Documentation pages.
 
 # v0.5.0
 **2021-Jun-02**
