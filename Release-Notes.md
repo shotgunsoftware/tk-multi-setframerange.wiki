@@ -4,7 +4,7 @@ bugs we have fixed, features we have added and things that may have changed. If 
 questions about a particular release, don't hesitate to contact our support team!
 
 # v0.5.2
-**2024-Jan-1
+**2024-Jan-1**
 
 Fix error handling issue (Thanks to @diegogarciahuerta) and documentation updates.
 
